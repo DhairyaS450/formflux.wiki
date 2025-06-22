@@ -11,7 +11,7 @@ Slideshow Link: https://devpost.com/software/form-flux?ref_content=user-portfoli
 
 Video linked to Devpost: https://www.youtube.com/shorts/GzWJNmXxcTw
 
-Final Video: https://youtube.com/shorts/GzWJNmXxcTw
+Final Video: https://www.youtube.com/shorts/GjMgLozoJ7s
 
 ## Made With
 
